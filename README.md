@@ -1,105 +1,98 @@
-<h1 align="center">Hi 👋, I'm Sachinthaka Chandimal</h1>
+<div align="center">
 
-<h3 align="center">
-Undergraduate Computer Science Student at University of Kelaniya, Sri Lanka
-</h3>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:7F00FF,100:00D9FF&height=220&section=header&text=Sachinthaka%20Chandimal&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Computer%20Science%20Undergraduate&descAlignY=60" />
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=sachinthaka2002&label=Profile%20Views&color=0e75b6&style=flat" alt="sachinthaka2002" />
-</p>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Hello+World!+Welcome+to+my+profile;Computer+Science+Undergraduate;Data+Science+Enthusiast;Software+Development+%7C+AI+%7C+IoT;Always+Learning+New+Technologies" alt="Typing introduction" /></a>
 
----
+<p>🎓 University of Kelaniya, Sri Lanka 🇱🇰</p>
+
+<a href="https://sachinthaka.live/"><img src="https://img.shields.io/badge/Portfolio-00D9FF?style=for-the-badge&logo=googlechrome&logoColor=black" /></a>
+<a href="mailto:sachinthakachandimal350@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<img src="https://komarev.com/ghpvc/?username=sachinthaka2002&label=PROFILE+VIEWS&color=7F00FF&style=for-the-badge" alt="Profile views" />
+
+</div>
 
 ## 👨‍💻 About Me
 
-- 🎓 Undergraduate Computer Science Student at **University of Kelaniya**
-- 🔭 Currently working on **University Projects**
-- 🌱 Currently learning **Computer Science & Software Development**
-- 💬 Ask me about **C, C++, Java, HTML, and Programming Basics**
-- 📫 Reach me at **sachinthakachandimal350@gmail.com**
-- ⚡ Fun Fact: **I love Coding and Building Projects**
+<img align="right" width="290" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Coding animation" />
 
----
+- 🎓 Computer Science undergraduate at **University of Kelaniya**
+- 📊 Specializing in **Data Science**
+- 🔭 Currently working on university and personal projects
+- 🌱 Exploring software development, machine learning, AI and IoT
+- 💻 Interested in building software and mobile applications
+- 💬 Ask me about C, C++, Java, HTML and programming fundamentals
+- 🎨 Combining technical problem-solving with creative design
+- ⚡ I love coding and building practical projects
 
-## 🌐 Connect with Me
+<br clear="both" />
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/sachinthaka-chandimal-06b0b7331" target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" height="40" width="50"/>
-  </a>
+## 🌐 Connect With Me
 
-  <a href="https://github.com/sachinthaka2002" target="_blank">
-    <img src="https://github.com/Scar1109/skill-icons/blob/main/icons/Github-Light.svg" height="40" width="50"/>
-  </a>
+<div align="center">
+<a href="https://www.linkedin.com/in/sachinthaka-chandimal-06b0b7331"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://github.com/sachinthaka2002"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+<a href="https://www.facebook.com/sachinthaka.chandimal.9"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" /></a>
+<a href="https://www.instagram.com/sachinthaka_chandimal/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+<a href="https://www.hackerrank.com/@sachinthakachan1"><img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" /></a>
+</div>
 
-  <a href="https://www.facebook.com/sachinthaka.chandimal.9" target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" height="40" width="50"/>
-  </a>
+## 🛠️ Tech Stack
 
-  <a href="https://www.instagram.com/sachinthaka_chandimal/" target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" height="40" width="50"/>
-  </a>
+<div align="center">
 
-  <a href="https://www.hackerrank.com/@sachinthakachan1" target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" height="40" width="50"/>
-  </a>
-</p>
+### Programming & Web
+<img src="https://skillicons.dev/icons?i=c,cpp,java,js,html&theme=dark" alt="Programming languages" />
 
----
+### Databases
+<img src="https://skillicons.dev/icons?i=postgres&theme=dark" alt="Databases" />
 
-## 🛠️ Languages and Tools
+### Design & Development Tools
+<img src="https://skillicons.dev/icons?i=ai,ps,github&theme=dark" alt="Design and development tools" />
 
-<p align="center">
+</div>
 
-<a href="https://www.cprogramming.com/" target="_blank">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" width="40" height="40"/>
-</a>
+## 📊 GitHub Analytics
 
-<a href="https://www.w3schools.com/cpp/" target="_blank">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" width="40" height="40"/>
-</a>
+<div align="center">
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=sachinthaka2002&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="GitHub stats" />
+<img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=sachinthaka2002&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub streak" />
+<br />
+<img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sachinthaka2002&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top languages" />
+</div>
 
-<a href="https://www.java.com/" target="_blank">
-  <img src="https://github.com/devicons/devicon/blob/master/icons/java/java-original.svg" width="40" height="40"/>
-</a>
+## 📈 Contribution Activity
 
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank">
-  <img src="https://github.com/Scar1109/skill-icons/blob/main/icons/JavaScript.svg" width="40" height="40"/>
-</a>
+<div align="center">
+<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=sachinthaka2002&bg_color=0d1117&color=00d9ff&line=7f00ff&point=ffffff&area=true&hide_border=true" alt="Contribution activity graph" />
+</div>
 
-<a href="https://www.postgresql.org/" target="_blank">
-  <img src="https://github.com/Scar1109/skill-icons/blob/main/icons/PostgreSQL-Light.svg" width="40" height="40"/>
-</a>
+<!-- Uncomment after the snake workflow has successfully run.
+## 🐍 Contribution Snake
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sachinthaka2002/sachinthaka2002/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sachinthaka2002/sachinthaka2002/output/github-contribution-grid-snake.svg" />
+  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/sachinthaka2002/sachinthaka2002/output/github-contribution-grid-snake.svg" />
+</picture>
+</div>
+-->
 
-<a href="https://www.adobe.com/products/illustrator.html" target="_blank">
-  <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" width="40" height="40"/>
-</a>
+## 🚀 My Goals
 
-<a href="https://www.adobe.com/products/photoshop.html" target="_blank">
-  <img src="https://github.com/Scar1109/skill-icons/blob/main/icons/Photoshop.svg" width="40" height="40"/>
-</a>
+- Build impactful real-world software and mobile applications
+- Develop expertise in Data Science and Machine Learning
+- Improve my full-stack development skills
+- Explore modern AI and IoT technologies
+- Keep learning, creating and growing as a developer
 
-</p>
+<div align="center">
 
----
+### 💡 Code. Create. Innovate.
 
-## 📊 GitHub Stats
+**Thanks for visiting my profile!**
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sachinthaka2002&show_icons=true&theme=tokyonight" alt="stats" />
-</p>
+<a href="https://sachinthaka.live/">Explore my portfolio</a>
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sachinthaka2002&theme=tokyonight" alt="streak" />
-</p>
-
----
-
-## 🚀 Goals
-
-- Improve my Software Development Skills
-- Build Real-World Projects
-- Learn Modern Technologies
-- Become a Full-Stack Developer
-
----
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,50:7F00FF,100:0D1117&height=120&section=footer" />
+</div>
